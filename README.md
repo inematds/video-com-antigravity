@@ -21,6 +21,7 @@ e 4 conferidores que rodam no seu computador e pegam os erros mais comuns antes 
 Guia completo (landing + passo a passo): **https://inematds.github.io/video-com-antigravity/guia/**
 
 🎬 Vídeo: https://www.youtube.com/watch?v=FGEhgBlD1Hk (para quem está começando)
+🎬 Vídeo: https://www.youtube.com/watch?v=5CxE1HL8L00 (o que a demonstração mostrou)
 
 ## O processo, do início ao fim
 

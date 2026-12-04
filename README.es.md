@@ -21,6 +21,7 @@ y 4 verificadores que corren en tu computadora y detectan los errores más comun
 Guía completa (landing + paso a paso): **https://inematds.github.io/video-com-antigravity/guia/es/**
 
 🎬 Video: https://www.youtube.com/watch?v=FGEhgBlD1Hk (para quien empieza)
+🎬 Video: https://www.youtube.com/watch?v=5CxE1HL8L00 (lo que mostró la demostración)
 
 ## El proceso, de principio a fin
 
