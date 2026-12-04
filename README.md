@@ -1,0 +1,85 @@
+# Do assunto ao vídeo com o Google Antigravity 2.0
+
+[![Do assunto ao vídeo com o Antigravity](guia/assets/banner.jpg)](https://inematds.github.io/video-com-antigravity/guia/)
+
+**🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
+
+## O que é
+
+O Google Antigravity 2.0 é o app de agentes do Google, e tem uma tela para quem não programa (o layout Knowledge Work). Com ele dá
+para fazer um episódio do YouTube em 5 etapas: achar o assunto, escrever o roteiro, criar os gráficos animados, buscar os
+clipes de apoio (B-roll) e montar o MP4 em 1080p. Este kit traz os 5 prompts em português, os modelos do roteiro e do placar,
+e 4 conferidores que rodam no seu computador e pegam os erros mais comuns antes de você gastar cota. Precisa só de Python 3.
+
+> **Importante:** este kit **não testou o Antigravity**: ele não está instalado na máquina onde o kit foi feito. O que o app faz
+> vem da [documentação oficial](https://antigravity.google/docs). As "saídas reais" deste repositório são dos nossos 4 scripts.
+> **Plano:** o Gemini 4 Hydrogen está em todos os planos, inclusive o grátis. O Neon, o Orchestrator e o `/swarm` são dos planos
+> Google AI Pro e Ultra. Cada prompt diz como fazer no grátis. Tabela completa em [`CUIDADOS.md`](CUIDADOS.md).
+
+## 📖 Guia de uso
+
+Guia completo (landing + passo a passo): **https://inematds.github.io/video-com-antigravity/guia/**
+
+## O processo, do início ao fim
+
+Quem faz: 🧠 você · ⚙️ script deste kit · 🤖 o agente no Antigravity
+
+| # | Passo | Comando / arquivo | Quem |
+|---|---|---|---|
+| 1 | Pedir 3 assuntos da semana com tração, com links e views | `/browser …` ([`prompts/01-pesquisa.md`](prompts/01-pesquisa.md)) | 🤖 |
+| 2 | Conferir se o vídeo campeão bomba mesmo ou é só canal grande (views por hora × mediana do canal) | `python3 ritmo.py pesquisa.csv --alvo "título"` | ⚙️ |
+| 3 | Escolher a pergunta que dá para testar na tela | prompt 3 da etapa 1 | 🧠 + 🤖 |
+| 4 | Estudar como 3 bons canais contam a história e salvar como skill de roteiro | `/swarm …` ([`prompts/02-roteiro.md`](prompts/02-roteiro.md)) | 🤖 |
+| 5 | Escrever o episódio com `[TELA]`, `[BROLL]` e `[RESULTADO]` em branco | modelo [`modelos/episodio.md`](modelos/episodio.md) | 🤖 |
+| 6 | Conferir o roteiro: gancho, telas, gatilhos, B-roll, duração, resultado em branco, pergunta no fecho (nota 0–7) | `python3 checar_roteiro.py episodio.md --tempos` | ⚙️ |
+| 7 | Marcar 4 gráficos com a palavra-gatilho e gerar as animações 16:9 | [`prompts/03-graficos.md`](prompts/03-graficos.md) | 🤖 |
+| 8 | Buscar um clipe de ~6 s para cada buraco, com outro agente conferindo o tempo | `/swarm …` ([`prompts/04-broll.md`](prompts/04-broll.md)) | 🤖 |
+| 9 | Conferir os clipes: link, duração, **autorização de reúso**, conferido | `python3 checar_broll.py broll.csv --roteiro episodio.md` | ⚙️ |
+| 10 | Filmar o teste e preencher o placar | [`modelos/placar.md`](modelos/placar.md) | 🧠 |
+| 11 | Gerar a narração, montar e pedir a prévia | [`prompts/05-edicao.md`](prompts/05-edicao.md) | 🤖 |
+| 12 | Conferir o segundo exato de cada gatilho na narração (cedo/tarde) | `python3 tempos.py episodio.md narracao.srt --previsto 1=12` | ⚙️ |
+| 13 | Assistir à abertura com som, ajustar e exportar o MP4 1080p aprovado | "Segure essa revelação até eu dizer…" | 🧠 + 🤖 |
+
+## O que tem aqui
+
+| Arquivo | Para quê |
+|---|---|
+| `prompts/01…05` | Os 5 prompts em PT, um por etapa, com o plano que cada um pede e a alternativa no grátis |
+| `ritmo.py` | Views por hora e quantas vezes isso é a mediana do canal (1,5x ou mais = acima do normal) |
+| `checar_roteiro.py` | 7 itens, nota 0–7; `--tempos` estima quando cada gráfico revela; sai com 0 se a nota for ≥ 6 |
+| `checar_broll.py` | Barra clipe sem autorização de reúso, sem conferência, fora de 3–10 s; `--roteiro` põe na ordem |
+| `tempos.py` | Lê a legenda da narração e diz o segundo de cada palavra-gatilho; `--previsto` diz se está cedo ou tarde |
+| `modelos/` | `episodio.md`, `placar.md`, `pesquisa.csv`, `broll.csv` |
+| `exemplos/` | Episódio de exemplo (nota 7/7, resultados em branco), CSVs e legenda de exemplo, `saidas.txt` |
+| `CUIDADOS.md` | O que roda no grátis, reúso de clipes, resultado que não se inventa, cota |
+| `tests/` | 22 testes: `python3 -m unittest discover -s tests -t .` |
+
+Saída real (do `ritmo.py`, com o CSV de exemplo):
+
+```text
+Alvo: Notícia A: IA lê conta de luz (exemplo)
+  302.000 views em 23 h = 13.130 views por hora
+  Mediana dos outros vídeos do canal: 8.000 views por hora
+  Leitura: 1.6x — ACIMA do normal do canal
+```
+
+No mesmo CSV, o vídeo do canal pequeno faz só 1.750 views por hora, mas isso é **12,8x** o normal dele: o assunto pegou ali.
+Todas as saídas: [`exemplos/saidas.txt`](exemplos/saidas.txt).
+
+## Manutenção
+
+```bash
+python3 -m unittest discover -s tests -t .
+# depois de mudar um script ou exemplo, regenere exemplos/saidas.txt com os 4 comandos que estão no topo de cada bloco dele
+```
+
+## Fontes
+
+- Documentação oficial do Google Antigravity: [modelos e Orchestrator](https://antigravity.google/docs/models),
+  [planos](https://antigravity.google/docs/plans), [`/browser`](https://antigravity.google/docs/commands/browser),
+  [`/swarm`](https://antigravity.google/docs/swarm), [primeiros passos](https://antigravity.google/docs/getting-started).
+- Fluxo de 5 etapas inspirado numa demonstração pública em vídeo (dezembro de 2026); prompts reescritos em português pelo INEMA.
+
+## Licença
+
+MIT. Kit grátis do [INEMA.CLUB](https://inema.club).
