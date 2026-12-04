@@ -20,6 +20,8 @@ e 4 conferidores que rodam no seu computador e pegam os erros mais comuns antes 
 
 Guia completo (landing + passo a passo): **https://inematds.github.io/video-com-antigravity/guia/**
 
+🎬 Vídeo: https://www.youtube.com/watch?v=FGEhgBlD1Hk (para quem está começando)
+
 ## O processo, do início ao fim
 
 Quem faz: 🧠 você · ⚙️ script deste kit · 🤖 o agente no Antigravity

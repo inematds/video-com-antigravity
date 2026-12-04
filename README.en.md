@@ -20,6 +20,8 @@ and 4 checkers that run on your computer and catch the most common mistakes befo
 
 Full guide (landing + step by step): **https://inematds.github.io/video-com-antigravity/guia/en/**
 
+🎬 Video: https://www.youtube.com/watch?v=FGEhgBlD1Hk (for beginners)
+
 ## The process, from start to finish
 
 Who does it: 🧠 you · ⚙️ script from this kit · 🤖 the agent in Antigravity
