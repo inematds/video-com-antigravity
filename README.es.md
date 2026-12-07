@@ -23,6 +23,8 @@ Guía completa (landing + paso a paso): **https://inematds.github.io/video-com-a
 🎬 Video: https://www.youtube.com/watch?v=FGEhgBlD1Hk (para quien empieza)
 🎬 Video: https://www.youtube.com/watch?v=5CxE1HL8L00 (lo que mostró la demostración)
 
+🛠️ Construir desde cero (playbook): [`PLAYBOOK.md`](PLAYBOOK.md) (en portugués), de la carpeta vacía al kit verificado, con los comandos, los prompts y las pruebas.
+
 ## El proceso, de principio a fin
 
 Quién lo hace: 🧠 tú · ⚙️ script de este kit · 🤖 el agente en Antigravity

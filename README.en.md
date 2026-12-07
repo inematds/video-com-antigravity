@@ -23,6 +23,8 @@ Full guide (landing + step by step): **https://inematds.github.io/video-com-anti
 🎬 Video: https://www.youtube.com/watch?v=FGEhgBlD1Hk (for beginners)
 🎬 Video: https://www.youtube.com/watch?v=5CxE1HL8L00 (what the demo showed)
 
+🛠️ Build it from scratch (playbook): [`PLAYBOOK.md`](PLAYBOOK.md) (in Portuguese), from an empty folder to a checked kit, with the commands, prompts and tests.
+
 ## The process, from start to finish
 
 Who does it: 🧠 you · ⚙️ script from this kit · 🤖 the agent in Antigravity
