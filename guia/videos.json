@@ -1,0 +1,25 @@
+{
+ "versao": 1,
+ "videos": [
+  {
+   "id": "FGEhgBlD1Hk",
+   "tipo": "explicativo",
+   "formato": "16:9",
+   "idioma": "pt",
+   "titulo": "",
+   "data": "",
+   "canal": "",
+   "fonte": "pagina"
+  },
+  {
+   "id": "5CxE1HL8L00",
+   "tipo": "explicativo",
+   "formato": "16:9",
+   "idioma": "pt",
+   "titulo": "",
+   "data": "",
+   "canal": "",
+   "fonte": "pagina"
+  }
+ ]
+}
