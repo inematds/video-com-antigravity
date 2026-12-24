@@ -25,6 +25,26 @@ Guia completo (landing + passo a passo): **https://inematds.github.io/video-com-
 
 🛠️ Construir do zero (playbook): [`PLAYBOOK.md`](PLAYBOOK.md), da pasta vazia ao kit conferido, com os comandos, os prompts e os testes.
 
+## O que vem no kit
+
+Este kit serve para você levar um assunto da semana até o vídeo pronto no Google Antigravity, com pedidos prontos e conferidores que pegam os erros mais comuns. Para isso, você recebe:
+
+**As peças principais**
+
+- **[Cinco etapas de pedidos prontos](prompts/)**: trazem os textos para colar no Antigravity: pesquisa, roteiro, gráficos, clipes de apoio e edição.
+- **[Conferidor de audiência](ritmo.py)**: calcula as visualizações por hora e compara cada vídeo com o normal do próprio canal.
+- **[Conferidor de roteiro](checar_roteiro.py)**: dá nota de 0 a 7 para itens como gancho, marcas de tela, duração e pergunta final, e diz como corrigir.
+- **[Conferidor de clipes](checar_broll.py)**: barra na sua lista o clipe sem autorização de reúso anotada, sem conferência ou com duração fora de 3 a 10 segundos.
+- **[Conferidor do tempo dos gráficos](tempos.py)**: lê a legenda da narração e mostra em que segundo cada gráfico deve aparecer.
+- **[Modelos para preencher](modelos/)**: dão o formato do roteiro, do placar do teste, da pesquisa de vídeos e da lista de clipes.
+
+**O que vem junto**
+
+- **[Exemplo de episódio](exemplos/)**: mostra roteiro, planilhas e legenda fictícios, com a resposta de cada conferidor.
+- **[Folha de cuidados](CUIDADOS.md)**: explica o que roda no plano grátis e no pago, quando um clipe pode ser usado e por que não inventar resultado.
+- **[Manual para montar o kit](PLAYBOOK.md)**: ensina a refazer o kit a partir de uma pasta vazia, com comandos e conferência dos passos.
+- **[Testes dos conferidores](tests/test_kit.py)**: verificam com 22 testes automáticos se os quatro conferidores respondem como deveriam.
+
 ## O processo, do início ao fim
 
 Quem faz: 🧠 você · ⚙️ script deste kit · 🤖 o agente no Antigravity

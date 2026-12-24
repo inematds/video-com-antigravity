@@ -25,6 +25,26 @@ Guía completa (landing + paso a paso): **https://inematds.github.io/video-com-a
 
 🛠️ Construir desde cero (playbook): [`PLAYBOOK.md`](PLAYBOOK.md) (en portugués), de la carpeta vacía al kit verificado, con los comandos, los prompts y las pruebas.
 
+## Qué incluye el kit
+
+Este kit te ayuda a llevar un tema de la semana hasta el video listo en Google Antigravity, con pedidos listos y verificadores que detectan los errores más comunes. Para eso, recibes lo siguiente:
+
+**Las piezas principales**
+
+- **[Cinco etapas de pedidos listos](prompts/)**: traen los textos para pegar en Antigravity: investigación, guion, gráficos, clips de apoyo y edición.
+- **[Verificador de audiencia](ritmo.py)**: calcula las vistas por hora y compara cada video con lo normal del mismo canal.
+- **[Verificador de guion](checar_roteiro.py)**: pone una nota de 0 a 7 a puntos como el gancho, las marcas de pantalla, la duración y la pregunta final, y dice cómo corregir.
+- **[Verificador de clips](checar_broll.py)**: bloquea en tu lista el clip sin la autorización de reutilización anotada, sin comprobación o con una duración fuera de 3 a 10 segundos.
+- **[Verificador del tiempo de los gráficos](tempos.py)**: lee los subtítulos de la narración y muestra en qué segundo debe aparecer cada gráfico.
+- **[Plantillas para completar](modelos/)**: dan el formato del guion, del marcador de la prueba, de la investigación de videos y de la lista de clips.
+
+**Lo que viene incluido**
+
+- **[Ejemplo de episodio](exemplos/)**: muestra un guion, hojas de cálculo y subtítulos ficticios, con la respuesta de cada verificador.
+- **[Hoja de cuidados (en portugués)](CUIDADOS.md)**: explica qué corre en el plan gratuito y en el de pago, cuándo se puede usar un clip y por qué no inventar un resultado.
+- **[Manual para armar el kit (en portugués)](PLAYBOOK.md)**: enseña a rehacer el kit desde una carpeta vacía, con comandos y comprobación de los pasos.
+- **[Pruebas de los verificadores](tests/test_kit.py)**: comprueban con 22 pruebas automáticas si los cuatro verificadores responden como deberían.
+
 ## El proceso, de principio a fin
 
 Quién lo hace: 🧠 tú · ⚙️ script de este kit · 🤖 el agente en Antigravity

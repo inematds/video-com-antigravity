@@ -25,6 +25,26 @@ Full guide (landing + step by step): **https://inematds.github.io/video-com-anti
 
 🛠️ Build it from scratch (playbook): [`PLAYBOOK.md`](PLAYBOOK.md) (in Portuguese), from an empty folder to a checked kit, with the commands, prompts and tests.
 
+## What’s in the kit
+
+This kit helps you take a topic of the week all the way to a finished video in Google Antigravity, with ready-made requests and checkers that catch the most common mistakes. Here’s what you get:
+
+**The main pieces**
+
+- **[Five steps of ready-made requests](prompts/)**: bring the texts to paste into Antigravity: research, script, graphics, supporting clips and editing.
+- **[Audience checker](ritmo.py)**: calculates the views per hour and compares each video with the normal for its own channel.
+- **[Script checker](checar_roteiro.py)**: scores items like the hook, on-screen marks, length and closing question from 0 to 7, and says how to fix them.
+- **[Clip checker](checar_broll.py)**: blocks from your list any clip with no reuse permission noted, that nobody checked, or with a length outside 3 to 10 seconds.
+- **[Graphics timing checker](tempos.py)**: reads the narration's subtitles and shows at which second each graphic should appear.
+- **[Templates to fill in](modelos/)**: give the format for the script, the test scoreboard, the video research and the clip list.
+
+**What comes with it**
+
+- **[Sample episode](exemplos/)**: shows a fictional script, spreadsheets and subtitles, with each checker's answer.
+- **[Care sheet (in Portuguese)](CUIDADOS.md)**: explains what runs on the free plan and on the paid one, when a clip can be used and why you shouldn't invent a result.
+- **[Manual for building the kit (in Portuguese)](PLAYBOOK.md)**: teaches you to rebuild the kit from an empty folder, with commands and a check of each step.
+- **[Checker tests](tests/test_kit.py)**: verify with 22 automated tests that the four checkers respond as they should.
+
 ## The process, from start to finish
 
 Who does it: 🧠 you · ⚙️ script from this kit · 🤖 the agent in Antigravity
