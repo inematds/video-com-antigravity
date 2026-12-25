@@ -25,6 +25,13 @@ Guía completa (landing + paso a paso): **https://inematds.github.io/video-com-a
 
 🛠️ Construir desde cero (playbook): [`PLAYBOOK.md`](PLAYBOOK.md) (en portugués), de la carpeta vacía al kit verificado, con los comandos, los prompts y las pruebas.
 
+## Cuánto cuesta
+
+La guía y el kit son gratis, y el plan gratuito de Google Antigravity ya hace las 5 etapas, con un límite de uso que se renueva cada semana. Las funciones avanzadas requieren Google AI Pro o Ultra: revisa el precio en el sitio oficial. El kit no llama a ninguna API ni cobra por uso.
+
+- **🧠 IA:** En Antigravity, la IA investiga, escribe el guion, crea los gráficos, busca clips y monta el video. Todo eso gasta el límite de tu plan.
+- **⚙️ Programa, sin IA:** Los 4 verificadores se ejecutan en tu computador solo con Python 3. No llaman a ninguna IA ni a internet. Si una IA los ejecuta y explica el resultado, gasta el límite de su propio plan.
+
 ## Qué incluye el kit
 
 Este kit te ayuda a llevar un tema de la semana hasta el video listo en Google Antigravity, con pedidos listos y verificadores que detectan los errores más comunes. Para eso, recibes lo siguiente:

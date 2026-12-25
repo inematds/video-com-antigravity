@@ -25,6 +25,13 @@ Guia completo (landing + passo a passo): **https://inematds.github.io/video-com-
 
 🛠️ Construir do zero (playbook): [`PLAYBOOK.md`](PLAYBOOK.md), da pasta vazia ao kit conferido, com os comandos, os prompts e os testes.
 
+## Quanto custa
+
+O guia e o kit são grátis, e o plano grátis do Google Antigravity já faz as 5 etapas, com limite de uso que renova por semana. Os recursos avançados pedem Google AI Pro ou Ultra: confira o preço no site oficial. O kit não chama API nem cobra por uso.
+
+- **🧠 IA:** No Antigravity, a IA pesquisa, escreve o roteiro, cria os gráficos, busca clipes e monta o vídeo. Tudo isso gasta o limite do seu plano.
+- **⚙️ Programa, sem IA:** Os 4 conferidores rodam no seu computador só com Python 3. Não chamam IA nem internet. Se uma IA rodar e explicar o resultado, ela gasta o limite do plano dela.
+
 ## O que vem no kit
 
 Este kit serve para você levar um assunto da semana até o vídeo pronto no Google Antigravity, com pedidos prontos e conferidores que pegam os erros mais comuns. Para isso, você recebe:
